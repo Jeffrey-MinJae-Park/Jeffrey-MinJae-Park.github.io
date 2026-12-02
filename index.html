@@ -108,6 +108,8 @@ nav{min-width:0}
 .dgroup a span{min-width:0}
 .dgroup small{flex:0 0 auto;font-size:.7rem;color:var(--mut);font-variant-numeric:tabular-nums}
 .dgroup .sub{font-size:.68rem;font-weight:600;color:var(--mut);margin:10px 0 2px}
+.dgroup li.star a span::before{content:"\2605\00a0";color:var(--accent)}
+.docs .lede .key{color:var(--accent)}
 
 footer{max-width:1400px;margin:28px auto 0;
   padding-left:max(16px,env(safe-area-inset-left,0px));
@@ -147,7 +149,7 @@ footer a:hover{text-decoration:underline}
 
 <section class="docs" id="documents" aria-labelledby="docs-h">
   <h2 id="docs-h">Papers, reports and slides</h2>
-  <p class="lede">The full write-ups behind the slides above. Each opens as a PDF.</p>
+  <p class="lede">The full write-ups behind the slides above. Each opens as a PDF. <span class="key">&#9733;</span> marks my strongest work.</p>
   <div class="dgrid">
     <div class="dgroup">
       <h3>01 Lung Model</h3>
@@ -158,8 +160,8 @@ footer a:hover{text-decoration:underline}
     <div class="dgroup">
       <h3>02 Q-SPIN Lab: simulation manuals</h3>
       <ul>
-        <li><a href="docs/qspin-ring-resonator-manual.pdf" target="_blank" rel="noopener"><span>Ring resonator simulation (varFDTD)</span><small>47 slides</small></a></li>
-        <li><a href="docs/qspin-sfwm-manual.pdf" target="_blank" rel="noopener"><span>Spontaneous four-wave mixing (SFWM) microring photon source</span><small>15 slides</small></a></li>
+        <li class="star"><a href="docs/qspin-ring-resonator-manual.pdf" target="_blank" rel="noopener"><span>Ring resonator simulation (varFDTD)</span><small>47 slides</small></a></li>
+        <li class="star"><a href="docs/qspin-sfwm-manual.pdf" target="_blank" rel="noopener"><span>Spontaneous four-wave mixing (SFWM) microring photon source</span><small>15 slides</small></a></li>
         <li><a href="docs/qspin-spdc-manual.pdf" target="_blank" rel="noopener"><span>Spontaneous parametric down-conversion (SPDC)</span><small>7 slides</small></a></li>
         <li><a href="docs/qspin-hom-manual.pdf" target="_blank" rel="noopener"><span>Hong–Ou–Mandel (HOM) interference</span><small>7 slides</small></a></li>
         <li><a href="docs/qspin-unitary-circuit-manual.pdf" target="_blank" rel="noopener"><span>Unitary circuit generation and simulation</span><small>12 slides</small></a></li>
@@ -177,13 +179,13 @@ footer a:hover{text-decoration:underline}
       <ul>
         <li><a href="docs/mse404-c1-polymer-identification.pdf" target="_blank" rel="noopener"><span>Identification of six unknown polymers</span><small>19 pp</small></a></li>
         <li><a href="docs/mse404-c2-molecular-weight-viscometry-gpc.pdf" target="_blank" rel="noopener"><span>Polystyrene molecular weight by viscometry and GPC</span><small>26 pp</small></a></li>
-        <li><a href="docs/mse404-c3-copolymer-ftir.pdf" target="_blank" rel="noopener"><span>Styrene–MMA copolymer reactivity ratios by IR</span><small>14 pp</small></a></li>
+        <li class="star"><a href="docs/mse404-c3-copolymer-ftir.pdf" target="_blank" rel="noopener"><span>Styrene–MMA copolymer reactivity ratios by IR</span><small>14 pp</small></a></li>
         <li><a href="docs/mse404-c4-pla-crystallinity-dsc.pdf" target="_blank" rel="noopener"><span>PLA crystallinity by DSC</span><small>16 pp</small></a></li>
         <li><a href="docs/mse404-c5-melt-rheology.pdf" target="_blank" rel="noopener"><span>Melt rheology (group presentation)</span><small>16 slides</small></a></li>
       </ul>
       <p class="sub">Synthesis</p>
       <ul>
-        <li><a href="docs/mse404-s1-polystyrene-synthesis.pdf" target="_blank" rel="noopener"><span>Free radical and living anionic polystyrene</span><small>22 pp</small></a></li>
+        <li class="star"><a href="docs/mse404-s1-polystyrene-synthesis.pdf" target="_blank" rel="noopener"><span>Free radical and living anionic polystyrene</span><small>22 pp</small></a></li>
         <li><a href="docs/mse404-s2-self-healing-polymer.pdf" target="_blank" rel="noopener"><span>Self-healing Diels–Alder polymer</span><small>13 pp</small></a></li>
         <li><a href="docs/mse404-s3-polyaniline-sensor.pdf" target="_blank" rel="noopener"><span>Polyaniline chemiresistive HCl sensor</span><small>13 pp</small></a></li>
       </ul>
@@ -192,9 +194,15 @@ footer a:hover{text-decoration:underline}
       <h3>MSE 307 Materials Laboratory</h3>
       <ul>
         <li><a href="docs/mse307-1-optical-microscopy.pdf" target="_blank" rel="noopener"><span>Succinonitrile–camphor phase equilibria by hot-stage microscopy</span><small>19 pp</small></a></li>
-        <li><a href="docs/mse307-2-pyrometry.pdf" target="_blank" rel="noopener"><span>Infrared pyrometer calibration and emissivity</span><small>13 pp</small></a></li>
+        <li class="star"><a href="docs/mse307-2-pyrometry.pdf" target="_blank" rel="noopener"><span>Infrared pyrometer calibration and emissivity</span><small>13 pp</small></a></li>
         <li><a href="docs/mse307-3-thermal-stress-seals.pdf" target="_blank" rel="noopener"><span>Thermal expansion and glass-to-metal seal stress</span><small>15 pp</small></a></li>
-        <li><a href="docs/mse307-4-humidity-sensing-qcm.pdf" target="_blank" rel="noopener"><span>Humidity sensing with PVP/PEO films on a QCM</span><small>14 pp</small></a></li>
+        <li class="star"><a href="docs/mse307-4-humidity-sensing-qcm.pdf" target="_blank" rel="noopener"><span>Humidity sensing with PVP/PEO films on a QCM</span><small>14 pp</small></a></li>
+      </ul>
+    </div>
+    <div class="dgroup">
+      <h3>SE 411 Reliability Engineering</h3>
+      <ul>
+        <li class="star"><a href="docs/se411-reliability-redundancy-ga.pdf" target="_blank" rel="noopener"><span>Reliability-redundancy allocation by genetic algorithm</span><small>7 pp</small></a></li>
       </ul>
     </div>
   </div>
