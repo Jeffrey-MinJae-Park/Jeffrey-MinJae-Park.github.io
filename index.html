@@ -87,6 +87,28 @@ nav{min-width:0}
 .cap{flex:1 1 180px;min-width:0;font-size:.8rem;color:var(--mut);
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
+/* --- source documents --- */
+.docs{max-width:1400px;margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px))}
+.docs h2{font-family:var(--serif);font-size:1.15rem;margin:0 0 4px;letter-spacing:-.01em}
+.docs .lede{font-size:.82rem;color:var(--mut);margin:0 0 16px}
+.dgrid{column-count:3;column-gap:14px}
+@media (max-width:1100px){.dgrid{column-count:2}}
+@media (max-width:680px){.dgrid{column-count:1}}
+.dgroup{break-inside:avoid;margin:0 0 14px;display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.dgroup h3{font-size:.6rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--mut);margin:0 0 8px}
+.dgroup ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.dgroup a{display:flex;justify-content:space-between;gap:10px;align-items:baseline;
+  padding:5px 8px;margin:0 -8px;border-radius:6px;font-size:.82rem;line-height:1.35;
+  color:var(--fg);text-decoration:none}
+.dgroup a:hover{background:color-mix(in srgb,var(--fg) 6%,transparent);color:var(--accent)}
+.dgroup a:focus-visible{outline:2px solid var(--ring);outline-offset:-2px}
+.dgroup a span{min-width:0}
+.dgroup small{flex:0 0 auto;font-size:.7rem;color:var(--mut);font-variant-numeric:tabular-nums}
+.dgroup .sub{font-size:.68rem;font-weight:600;color:var(--mut);margin:10px 0 2px}
+
 footer{max-width:1400px;margin:28px auto 0;
   padding-left:max(16px,env(safe-area-inset-left,0px));
   padding-right:max(16px,env(safe-area-inset-right,0px));
@@ -122,6 +144,60 @@ footer a:hover{text-decoration:underline}
     </div>
   </div>
 </div>
+
+<section class="docs" id="documents" aria-labelledby="docs-h">
+  <h2 id="docs-h">Papers, reports and slides</h2>
+  <p class="lede">The full write-ups behind the slides above. Each opens as a PDF.</p>
+  <div class="dgrid">
+    <div class="dgroup">
+      <h3>01 Lung Model</h3>
+      <ul>
+        <li><a href="docs/lung-model-math-extended-essay.pdf" target="_blank" rel="noopener"><span>Surface area to volume ratio of human lungs: IB Mathematics Extended Essay</span><small>27 pp</small></a></li>
+      </ul>
+    </div>
+    <div class="dgroup">
+      <h3>02 Q-SPIN Lab: simulation manuals</h3>
+      <ul>
+        <li><a href="docs/qspin-sfwm-manual.pdf" target="_blank" rel="noopener"><span>Spontaneous four-wave mixing (SFWM) microring photon source</span><small>15 slides</small></a></li>
+        <li><a href="docs/qspin-spdc-manual.pdf" target="_blank" rel="noopener"><span>Spontaneous parametric down-conversion (SPDC)</span><small>7 slides</small></a></li>
+        <li><a href="docs/qspin-hom-manual.pdf" target="_blank" rel="noopener"><span>Hong–Ou–Mandel (HOM) interference</span><small>7 slides</small></a></li>
+        <li><a href="docs/qspin-unitary-circuit-manual.pdf" target="_blank" rel="noopener"><span>Unitary circuit generation and simulation</span><small>12 slides</small></a></li>
+      </ul>
+    </div>
+    <div class="dgroup">
+      <h3>03 Samsung Display</h3>
+      <ul>
+        <li><a href="docs/samsung-cpo-tapeout-and-simulation.pdf" target="_blank" rel="noopener"><span>Co-packaged optics: tapeout parameters and simulation results</span><small>26 slides</small></a></li>
+      </ul>
+    </div>
+    <div class="dgroup">
+      <h3>MSE 404 Polymer Laboratory</h3>
+      <p class="sub">Characterization</p>
+      <ul>
+        <li><a href="docs/mse404-c1-polymer-identification.pdf" target="_blank" rel="noopener"><span>Identification of six unknown polymers</span><small>19 pp</small></a></li>
+        <li><a href="docs/mse404-c2-molecular-weight-viscometry-gpc.pdf" target="_blank" rel="noopener"><span>Polystyrene molecular weight by viscometry and GPC</span><small>26 pp</small></a></li>
+        <li><a href="docs/mse404-c3-copolymer-ftir.pdf" target="_blank" rel="noopener"><span>Styrene–MMA copolymer reactivity ratios by IR</span><small>14 pp</small></a></li>
+        <li><a href="docs/mse404-c4-pla-crystallinity-dsc.pdf" target="_blank" rel="noopener"><span>PLA crystallinity by DSC</span><small>16 pp</small></a></li>
+        <li><a href="docs/mse404-c5-melt-rheology.pdf" target="_blank" rel="noopener"><span>Melt rheology (group presentation)</span><small>16 slides</small></a></li>
+      </ul>
+      <p class="sub">Synthesis</p>
+      <ul>
+        <li><a href="docs/mse404-s1-polystyrene-synthesis.pdf" target="_blank" rel="noopener"><span>Free radical and living anionic polystyrene</span><small>22 pp</small></a></li>
+        <li><a href="docs/mse404-s2-self-healing-polymer.pdf" target="_blank" rel="noopener"><span>Self-healing Diels–Alder polymer</span><small>13 pp</small></a></li>
+        <li><a href="docs/mse404-s3-polyaniline-sensor.pdf" target="_blank" rel="noopener"><span>Polyaniline chemiresistive HCl sensor</span><small>13 pp</small></a></li>
+      </ul>
+    </div>
+    <div class="dgroup">
+      <h3>MSE 307 Materials Laboratory</h3>
+      <ul>
+        <li><a href="docs/mse307-1-optical-microscopy.pdf" target="_blank" rel="noopener"><span>Succinonitrile–camphor phase equilibria by hot-stage microscopy</span><small>19 pp</small></a></li>
+        <li><a href="docs/mse307-2-pyrometry.pdf" target="_blank" rel="noopener"><span>Infrared pyrometer calibration and emissivity</span><small>13 pp</small></a></li>
+        <li><a href="docs/mse307-3-thermal-stress-seals.pdf" target="_blank" rel="noopener"><span>Thermal expansion and glass-to-metal seal stress</span><small>15 pp</small></a></li>
+        <li><a href="docs/mse307-4-humidity-sensing-qcm.pdf" target="_blank" rel="noopener"><span>Humidity sensing with PVP/PEO films on a QCM</span><small>14 pp</small></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <footer>
   <span>Jeffrey (MinJae) Park</span>
